@@ -1,0 +1,6 @@
+{
+  "name": "GreenNano 3D — Wastewater Remediation Showcase",
+  "description": "Interactive 3D scientific showcase and poster competition presentation for Green Nanotechnology for Sustainable Wastewater Treatment by Muzammil Javed, PMAS-Arid Agriculture University Rawalpindi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
